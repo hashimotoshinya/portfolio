@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <image href="og-background.png" width="1200" height="630"/>
+  <rect width="1200" height="630" fill="url(#fade)"/>
+  <rect x="80" y="126" width="72" height="6" rx="3" fill="#38bdf8"/>
+  <text x="80" y="190" fill="#7dd3fc" font-family="Arial, Hiragino Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="5">PORTFOLIO</text>
+  <text x="80" y="278" fill="#f8fafc" font-family="Arial, Hiragino Sans, sans-serif" font-size="62" font-weight="700" letter-spacing="1">SHINYA HASHIMOTO</text>
+  <text x="80" y="342" fill="#e2e8f0" font-family="Arial, Hiragino Sans, sans-serif" font-size="32" font-weight="600">Web Engineer</text>
+  <text x="80" y="405" fill="#bae6fd" font-family="Arial, Hiragino Sans, sans-serif" font-size="27" font-weight="600">Laravel / TypeScript</text>
+  <text x="80" y="484" fill="#cbd5e1" font-family="Arial, Hiragino Sans, sans-serif" font-size="24">要件を整理し、設計から実装・テストまで丁寧に取り組む</text>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#020617" stop-opacity="0.24"/>
+      <stop offset="0.56" stop-color="#020617" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

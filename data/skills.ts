@@ -1,0 +1,85 @@
+import type { Skill, SkillCategory } from '../types/skill'
+
+export const skillCategories: SkillCategory[] = [
+  'Backend',
+  'Frontend',
+  'Database',
+  'Test',
+  'Infrastructure / Tools',
+  'Other',
+]
+
+export const skills: Skill[] = [
+  {
+    id: 'php',
+    name: 'PHP',
+    category: 'Backend',
+    experienceType: 'スクール模擬案件',
+    summary: '認証、CRUD、検索、予約、決済、勤怠管理などを含むWebアプリケーションを実装しました。',
+    relatedWorkIds: ['flea-market-app', 'restaurant-reservation-app', 'attendance-management-app', 'fruit-sales-management-app'],
+  },
+  {
+    id: 'laravel',
+    name: 'Laravel',
+    category: 'Backend',
+    experienceType: 'スクール模擬案件',
+    summary: 'Form Request、認証、REST API、データのアクセス制御、Feature Testを用いた開発を行いました。',
+    relatedWorkIds: ['store-management-app', 'sns-app', 'contact-management-app'],
+  },
+  {
+    id: 'typescript',
+    name: 'TypeScript',
+    category: 'Frontend',
+    experienceType: '受託開発',
+    summary: 'Chrome拡張機能で、CSV読込、フォーム判定・自動入力、ローカル保存、送信制御、検証機能を実装しました。',
+    relatedWorkIds: ['form-outreach-extension'],
+  },
+  {
+    id: 'vue',
+    name: 'Vue.js',
+    category: 'Frontend',
+    experienceType: 'スクール模擬案件',
+    summary: 'コンポーネントを分割し、Laravel APIから取得した投稿・コメント・いいねを画面に表示しました。',
+    relatedWorkIds: ['sns-app'],
+  },
+  {
+    id: 'nuxt',
+    name: 'Nuxt',
+    category: 'Frontend',
+    experienceType: 'スクール模擬案件',
+    summary: '認証状態を確認しながら、APIを介した投稿、コメント、いいねの操作を実装しました。',
+    relatedWorkIds: ['sns-app'],
+  },
+  {
+    id: 'mysql',
+    name: 'MySQL',
+    category: 'Database',
+    experienceType: 'スクール模擬案件',
+    summary: 'ユーザー、商品、予約、勤怠などの関連データを扱い、アプリケーションの機能に必要なデータ構造を設計しました。',
+    relatedWorkIds: ['flea-market-app', 'restaurant-reservation-app', 'attendance-management-app'],
+  },
+  {
+    id: 'phpunit',
+    name: 'PHPUnit',
+    category: 'Test',
+    experienceType: 'スクール模擬案件',
+    summary: 'Feature TestとUnit Testで、認証、CRUD、操作権限、リレーション、決済処理のモックを確認しました。',
+    relatedWorkIds: ['store-management-app', 'sns-app', 'flea-market-app'],
+  },
+  {
+    id: 'docker',
+    name: 'Docker',
+    category: 'Infrastructure / Tools',
+    experienceType: 'スクール模擬案件',
+    summary: 'PHP、MySQL、Nginxなどを含むローカル開発環境を構築し、アプリケーションの起動・検証に利用しました。',
+    relatedWorkIds: ['sns-app', 'restaurant-reservation-app', 'attendance-management-app'],
+  },
+  {
+    id: 'chrome-extensions-api',
+    name: 'Chrome Extensions API / Manifest V3',
+    category: 'Infrastructure / Tools',
+    experienceType: '受託開発',
+    summary: '設定・履歴・ログを利用者のChrome内へ保存し、送信前確認や重複送信防止を含む安全制御を実装しました。',
+    relatedWorkIds: ['form-outreach-extension'],
+  },
+]
