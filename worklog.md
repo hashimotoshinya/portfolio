@@ -1,5 +1,13 @@
 # 作業ログ
 
+## 2026-08-17：本番公開後の確認を完了
+
+Netlifyの本番URLでトップページ、OGP画像、sitemap、robots.txtが外部から取得できることを確認しました。すべてHTTP 200で応答しています。トップページには設定したtitle、description、canonical URL、OGP画像の絶対URLが出力されていました。
+
+制作実績詳細ページの代表としてSNSアプリのページも確認し、作品名を含むtitle、作品ごとのdescription、詳細ページ自身のcanonical URLとOGP URLが出力されることを確認しました。これにより、トップページと各詳細ページのどちらを共有・検索されても、リンク先に対応した情報を伝えられる状態です。
+
+NetlifyはGitHubの`main`ブランチを監視しているため、今後は変更をGitHubへpushすると自動で本番サイトへ反映されます。新しい制作実績を追加した場合は、表示データだけでなく`public/sitemap.xml`にもURLを追加することを確認項目にします。
+
 ## 2026-08-17：本番URLに合わせてSEO・OGP設定を追加
 
 Netlifyで本番URLが`https://shinya-hashimoto-portfolio.netlify.app`に確定したため、トップページと制作実績詳細ページにcanonical URLを設定しました。canonical URLは検索エンジンへ「このページの正式なURL」を伝えるためのもので、Netlifyの仮URLやパラメータ付きURLがあっても評価が分散しにくくなります。
