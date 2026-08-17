@@ -1,8 +1,10 @@
 # Shinya Hashimoto Portfolio
 
-橋本伸也のWebエンジニア向けポートフォリオサイトです。Nuxt 4、Vue 3、TypeScript、Tailwind CSSで制作します。
+橋本伸也のWebエンジニア向けポートフォリオサイトです。Nuxt 4、Vue 3、TypeScript、Tailwind CSSで制作しています。
 
-現在はPhase 1の初期構成です。各セクションや制作実績の本実装は、Phase 2以降で追加します。
+公開サイト: [https://shinya-hashimoto-portfolio.netlify.app/](https://shinya-hashimoto-portfolio.netlify.app/)
+
+制作実績、使用技術と実装経験、開発への取り組み、これまでの経験を掲載しています。制作実績の詳細は、個別ページで確認できます。
 
 ## 必要な環境
 
