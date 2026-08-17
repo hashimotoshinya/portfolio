@@ -4,6 +4,7 @@ import { works } from '../../../data/works'
 const route = useRoute()
 const routeSlug = Array.isArray(route.params.slug) ? route.params.slug[0] : route.params.slug
 const work = works.find((candidate) => candidate.isPublic && candidate.slug === routeSlug)
+const siteUrl = 'https://shinya-hashimoto-portfolio.netlify.app'
 
 if (!work) {
   throw createError({
@@ -12,9 +13,23 @@ if (!work) {
   })
 }
 
+const workTitle = `${work.title} | 制作実績 | 橋本伸也`
+const workUrl = `${siteUrl}/works/${work.slug}`
+
 useHead({
-  title: `${work.title} | 制作実績 | 橋本伸也`,
-  meta: [{ name: 'description', content: work.summary }],
+  title: workTitle,
+  meta: [
+    { name: 'description', content: work.summary },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:title', content: workTitle },
+    { property: 'og:description', content: work.summary },
+    { property: 'og:url', content: workUrl },
+    { property: 'og:image', content: `${siteUrl}/og-image.png` },
+    { name: 'twitter:title', content: workTitle },
+    { name: 'twitter:description', content: work.summary },
+    { name: 'twitter:image', content: `${siteUrl}/og-image.png` },
+  ],
+  link: [{ rel: 'canonical', href: workUrl }],
 })
 </script>
 

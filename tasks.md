@@ -97,9 +97,9 @@
 - [x] OGP画像作成
 - [x] title設定
 - [x] description設定
-- [ ] canonical URL設定
-- [ ] sitemap設定
-- [ ] robots.txt設定
-- [ ] Netlify設定
-- [ ] 本番公開
+- [x] canonical URL設定
+- [x] sitemap設定
+- [x] robots.txt設定
+- [x] Netlify設定
+- [x] 本番公開
 - [ ] 公開後の動作確認

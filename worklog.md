@@ -1,5 +1,13 @@
 # 作業ログ
 
+## 2026-08-17：本番URLに合わせてSEO・OGP設定を追加
+
+Netlifyで本番URLが`https://shinya-hashimoto-portfolio.netlify.app`に確定したため、トップページと制作実績詳細ページにcanonical URLを設定しました。canonical URLは検索エンジンへ「このページの正式なURL」を伝えるためのもので、Netlifyの仮URLやパラメータ付きURLがあっても評価が分散しにくくなります。
+
+あわせて、作成済みのOGP画像を本番URLの絶対URLで参照する設定を追加しました。URLをSNSやチャットで共有したときは、タイトル、description、1200px × 630pxのOGP画像が共有カードに使われます。制作実績詳細ページでは、作品ごとのtitle・概要・正式URLを使うため、リンク先の内容も判別しやすくなります。
+
+`public/sitemap.xml`にはトップページと公開中の9件の制作実績詳細ページを登録しました。`public/robots.txt`ではクロールを許可し、sitemapの場所を検索エンジンへ知らせています。制作実績を追加・非公開にした際は、sitemapにも同じ変更を反映する運用にします。
+
 ## 2026-08-17：GitHubリポジトリを接続して初回公開
 
 ポートフォリオ本体をGitHubの`hashimotoshinya/portfolio`リポジトリへ初回公開しました。今後は、このリポジトリに変更をpushすると、Netlifyと連携した後に同じ内容を公開サイトへ反映できる状態になります。
